@@ -1,44 +1,56 @@
-# 🌦️ Weather Insight App (Vanilla JS Version)
+# 🌦️ Weather Insight App (Vanilla JavaScript)
 
-A real-time weather dashboard utilizing native asynchronous JavaScript operations to consume external REST endpoints and dynamically format environmental metrics inside the DOM.
-
----
-
-### 🚀 Live Deployment
-👉 **[Click Here to View Live Weather](https://03-weather-app-js.vercel.app/)**
+A real-time weather app built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)**. It uses `async/await` and the **Fetch API** to retrieve current weather details from the `wttr.in` REST API and update the DOM dynamically.
 
 ---
 
-### 🛠️ Technical Implementation & Core Concepts
-
-This repository serves as a practical showcase of fundamental JavaScript execution layers, clean DOM tree synchronization, and micro-interaction styling properties:
-
-**Asynchronous Network Requests:** Implemented the modern `Async/Await` pipeline coupled with the native `Fetch API` to handle non-blocking asynchronous requests from third-party weather endpoints.
-
-**API Data Parsing:** Formatted JSON data matrices retrieved from the wttr.in API, parsing string streams into human-readable meteorological data clusters.
-
-**Dynamic DOM Binding:** Managed real-time DOM updates via optimized query selector injections to repaint performance layouts cleanly upon each search query event.
-
-**Error Boundary Handling:** Coded custom try/catch logical blocks to manage network failures, bad location inputs, and standard fallback exceptions gracefully.
+## 🚀 Live Demo
+👉 **[View Live Weather App](https://03-weather-app-js.vercel.app/)**
 
 ---
 
-### 📦 Tech Stack Used
-
-**Presentation Layer:** HTML5 Semantic Layout
-
-**Styling Architecture:** CSS3 Structure
-
-**Functional Modules:** Asynchronous JavaScript (ES6+ Principles)
-
-**Data Provider:** wttr.in REST API Engine
+## ✨ Features
+- **City Search:** Fetch real-time weather data for any city using a clean search interface.
+- **Live Weather Details:** Parses JSON responses from the `wttr.in` API to display current weather metrics.
+- **Dynamic DOM Updates:** Updates the UI smoothly without reloading the page.
+- **Error Handling:** Uses `try/catch` blocks to handle network failures and invalid city inputs gracefully.
+- **Responsive UI:** Styled with a clean, dark-themed responsive layout.
 
 ---
 
-### 📂 Repository Codebase Structure
+## 🔄 How it Works
+1. **Search Trigger:** Entering a city name and submitting calls an asynchronous JavaScript function.
+2. **API Request:** `fetch()` with `async/await` requests JSON weather data from the `wttr.in` API endpoint inside a `try/catch` block.
+3. **Render Data:** The returned JSON is parsed and injected directly into the DOM elements to display the latest weather.
 
-**index.html** - Main markup file containing search components, dynamic metric displays, and data injection nodes.
+---
 
-**script.js** - Logic module managing asynchronous network transfers, API query string processing, and DOM repainting.
+## 📦 Tech Stack
+- **Markup:** HTML5
+- **Styling:** CSS3
+- **Logic:** Vanilla JavaScript (ES6+, `async/await`, Fetch API, DOM Manipulation)
+- **API:** `wttr.in` REST API
 
-**style.css** - Custom UI presentation styles providing a dark responsive theme and polished search layouts.
+---
+
+## 📂 Project Structure
+```text
+├── index.html   # Main markup, search input, and weather display layout
+├── style.css    # Dark responsive theme and layout styling
+└── script.js    # Async API fetch, error handling, and DOM updates
+```
+
+---
+
+## 🖥️ Run Locally
+```bash
+git clone https://github.com/siddharthjohare/03-weather-app-js.git
+cd 03-weather-app-js
+```
+
+---
+
+## 🔧 Future Improvements
+- Add a 3-day forecast view
+- Save the last searched city in `localStorage`
+- Add a screenshot or short demo GIF
